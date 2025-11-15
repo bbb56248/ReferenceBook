@@ -1,0 +1,15 @@
+2025-11-10 23:52:25 ERROR LoggingError:10 - Question answer = empty
+org.itstep.mystat.java_8.exception.correct_data_missing_exception.StringFieldIsEmptyException: Question answer = empty
+	at org.itstep.mystat.java_8.model.data.Level.checkFieldForCorrectness(Level.java:44)
+	at org.itstep.mystat.java_8.model.data.Question.checkFieldForCorrectness(Question.java:26)
+	at org.itstep.mystat.java_8.model.data.Question.getAnswer(Question.java:16)
+	at org.itstep.mystat.java_8.view.base_window.base_window_component.MyTree.lambda$2(MyTree.java:33)
+	at java.base/java.util.LinkedHashMap$LinkedValues.forEach(LinkedHashMap.java:647)
+	at org.itstep.mystat.java_8.view.base_window.base_window_component.MyTree.lambda$1(MyTree.java:30)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.itstep.mystat.java_8.view.base_window.base_window_component.MyTree.lambda$0(MyTree.java:27)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.itstep.mystat.java_8.view.base_window.base_window_component.MyTree.<init>(MyTree.java:24)
+	at org.itstep.mystat.java_8.view.base_window.BaseWindow.createWindow(BaseWindow.java:192)
+	at org.itstep.mystat.java_8.view.base_window.BaseWindow.<init>(BaseWindow.java:63)
+	at org.itstep.mystat.java_8.Main.main(Main.java:25)
